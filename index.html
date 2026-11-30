@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NoodleLab — Hot. Bold. Built Your Way. | FUTA Akure</title>
+  <meta name="description" content="Custom noodle & egg bowls for FUTA students and everyone hustling through Akure. Ready in under 5 minutes. Open till midnight at West Gate, FUTA.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!--
+    ============================================================
+    LOGO PLACEMENT (drop your PNG files here):
+    Folder: ./images/
+
+    1) Navbar logo (horizontal/wordmark recommended):
+       - Save as: images/noodlelab-logo.png
+       - Then in the <img> below (inside .nav-logo), set src to "images/noodlelab-logo.png"
+
+    2) Footer logo (can be same file):
+       - Save as: images/noodlelab-logo.png (reuse) OR images/noodlelab-logo-footer.png
+       - Update the <img> in footer .footer-brand if using a different file
+
+    If you prefer a different filename, just change the src paths in the HTML.
+    ============================================================
+  -->
+
+  <!-- Floating WhatsApp Button (always visible) -->
+  <a
+    class="whatsapp-float"
+    href="https://wa.me/2348083431010?text=Hi%20NoodleLab!%20I%20want%20to%20order%20a%20bowl%20%F0%9F%8D%9C"
+    target="_blank"
+    rel="noopener"
+    aria-label="Order on WhatsApp"
+  >
+    <i class="fa-brands fa-whatsapp"></i>
+    <span>Order</span>
+  </a>
+
+  <!-- Navbar -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="nav-logo" href="#hero" aria-label="NoodleLab home">
+        <!-- Replace src with your logo file, e.g. images/noodlelab-logo.png -->
+        <img
+          src="images/noodlelab-logo.png"
+          alt="NoodleLab logo"
+          class="nav-logo-img"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        >
+        <span class="nav-logo-fallback" aria-hidden="true">
+          <span class="logo-mark">🍜</span>
+          <span class="logo-text">NOODLE<span class="accent">LAB</span></span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#menu">Menu</a>
+        <a href="#formula">Why Us</a>
+        <a href="#how">How to Order</a>
+      </nav>
+      <a
+        class="btn btn-nav"
+        href="https://wa.me/2348083431010?text=Hi%20NoodleLab!%20I%20want%20to%20order%20a%20bowl%20%F0%9F%8D%9C"
+        target="_blank"
+        rel="noopener"
+      >
+        <i class="fa-brands fa-whatsapp"></i> Order
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 1 — HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-bg-overlay" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">EXPERIMENT 00 · WEST GATE, FUTA</p>
+          <h1 class="hero-headline">HOT. BOLD.<br>BUILT YOUR WAY.</h1>
+          <p class="hero-sub">Custom noodle &amp; egg bowls for FUTA students and everyone hustling through Akure. Ready in under 5 minutes, delivered to your hostel.</p>
+          <div class="hero-actions">
+            <a
+              class="btn btn-primary btn-cta-pulse"
+              href="https://wa.me/2348083431010?text=Hi%20NoodleLab!%20I%20want%20to%20order%20a%20bowl%20%F0%9F%8D%9C"
+              target="_blank"
+              rel="noopener"
+            >
+              <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+            </a>
+          </div>
+          <p class="hero-meta"><i class="fa-regular fa-clock"></i> Open daily · 7AM – 12AM · West Gate, FUTA Akure</p>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-image-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=900&h=1100&fit=crop"
+              alt="Steaming bowl of noodles"
+              class="hero-img"
+            >
+            <div class="hero-img-glow"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2 — TRUST STRIP -->
+    <section class="trust-strip" aria-label="Trust highlights">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <span class="trust-icon"><i class="fa-solid fa-bolt"></i></span>
+          <div class="trust-text">
+            <strong>Under 5 mins</strong>
+            <span>fast like FUTA moves</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon"><i class="fa-solid fa-moon"></i></span>
+          <div class="trust-text">
+            <strong>Open till midnight</strong>
+            <span>there when others close</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon"><i class="fa-solid fa-motorcycle"></i></span>
+          <div class="trust-text">
+            <strong>Hostel delivery</strong>
+            <span>via WhatsApp</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3 — THE MENU ("Today's Formulas") -->
+    <section class="menu-section" id="menu">
+      <div class="container">
+        <p class="section-label">EXPERIMENT 01 · TODAY'S FORMULAS</p>
+        <h2 class="section-headline">PICK YOUR <span class="text-accent">FORMULA</span></h2>
+        <p class="section-sub">From broke-but-hungry to full premium. Every bowl is built your way.</p>
+
+        <div class="menu-grid">
+          <!-- Formula 01 -->
+          <article class="menu-card">
+            <div class="menu-card-top">
+              <span class="menu-tag">FORMULA 01</span>
+              <span class="menu-price">₦500</span>
+            </div>
+            <h3 class="menu-name">The Student Bowl</h3>
+            <p class="menu-desc">The broke-but-hungry classic. Noodles, egg, done.</p>
+            <a
+              class="menu-order-btn"
+              href="https://wa.me/2348083431010?text=Hi%20NoodleLab!%20I%27d%20like%20to%20order%20Formula%2001%20%E2%80%94%20The%20Student%20Bowl%20(%E2%82%A6500)%20please."
+              target="_blank"
+              rel="noopener"
+            >
+              Order this <i class="fa-brands fa-whatsapp"></i>
+            </a>
+          </article>
+
+          <!-- The Double -->
+          <article class="menu-card">
+            <div class="menu-card-top">
+              <span class="menu-tag">FORMULA 02</span>
+              <span class="menu-price">₦900</span>
+            </div>
+            <h3 class="menu-name">The Double</h3>
+            <p class="menu-desc">Two eggs, extra kick. For the serious appetite.</p>
+            <a
+              class="menu-order-btn"
+              href="https://wa.me/2348083431010?text=Hi%20NoodleLab!%20I%27d%20like%20to%20order%20The%20Double%20(%E2%82%A6900)%20please."
+              target="_blank"
+              rel="noopener"
+            >
+              Order this <i class="fa-brands fa-whatsapp"></i>
+            </a>
+          </article>
+
+          <!-- The Lab Special -->
+          <article class="menu-card menu-card-featured">
+            <div class="menu-card-badge">LAB PICK</div>
+            <div class="menu-card-top">
+              <span class="menu-tag">FORMULA 03</span>
+              <span class="menu-price">₦1,100</span>
+            </div>
+            <h3 class="menu-name">The Lab Special</h3>
+            <p class="menu-desc">Our signature blend — spice, crunch, full flavour.</p>
+            <a
+              class="menu-order-btn"
+              href="https://wa.me/2348083431010?text=Hi%20NoodleLab!%20I%27d%20like%20to%20order%20The%20Lab%20Special%20(%E2%82%A61%2C100)%20please."
+              target="_blank"
+              rel="noopener"
+            >
+              Order this <i class="fa-brands fa-whatsapp"></i>
+            </a>
+          </article>
+
+          <!-- The Full Experiment -->
+          <article class="menu-card">
+            <div class="menu-card-top">
+              <span class="menu-tag">FORMULA 04</span>
+              <span class="menu-price">₦1,400</span>
+            </div>
+            <h3 class="menu-name">The Full Experiment</h3>
+            <p class="menu-desc">Premium protein, everything in the lab. Built your way.</p>
+            <a
+              class="menu-order-btn"
+              href="https://wa.me/2348083431010?text=Hi%20NoodleLab!%20I%27d%20like%20to%20order%20The%20Full%20Experiment%20(%E2%82%A61%2C400)%20please."
+              target="_blank"
+              rel="noopener"
+            >
+              Order this <i class="fa-brands fa-whatsapp"></i>
+            </a>
+          </article>
+        </div>
+
+        <p class="menu-note"><i class="fa-solid fa-flask"></i> Full customisation, always. Your bowl, your way. 🧪</p>
+      </div>
+    </section>
+
+    <!-- SECTION 4 — WHY NOODLELAB ("The Formula") -->
+    <section class="formula-section" id="formula">
+      <div class="container">
+        <p class="section-label">EXPERIMENT 02 · THE FORMULA</p>
+        <h2 class="section-headline">WHY <span class="text-accent">NOODLELAB</span></h2>
+
+        <div class="formula-grid">
+          <article class="formula-card">
+            <div class="formula-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+            <h3>The Gap</h3>
+            <p>Mama puts close early. Chains treat noodles as an afterthought. We're the only dedicated noodle-and-egg brand at FUTA.</p>
+          </article>
+          <article class="formula-card">
+            <div class="formula-icon"><i class="fa-solid fa-flask"></i></div>
+            <h3>The Formula</h3>
+            <p>One kitchen, one customisable menu — from a ₦500 student bowl to a ₦1,400 premium bowl.</p>
+          </article>
+          <article class="formula-card">
+            <div class="formula-icon"><i class="fa-solid fa-shield-heart"></i></div>
+            <h3>The Promise</h3>
+            <p>Open daily till midnight. Dine in, WhatsApp delivery to your hostel, or order through campus reps.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5 — WHO WE FUEL -->
+    <section class="fuel-section" id="fuel">
+      <div class="container">
+        <p class="section-label">EXPERIMENT 03 · WHO WE FUEL</p>
+        <h2 class="section-headline">BUILT FOR <span class="text-accent">YOUR HUSTLE</span></h2>
+
+        <div class="fuel-grid">
+          <article class="fuel-card">
+            <div class="fuel-avatar">T</div>
+            <h3>Tunde</h3>
+            <p>wants better than mama put, at mama put prices.</p>
+          </article>
+          <article class="fuel-card">
+            <div class="fuel-avatar">A</div>
+            <h3>Amaka</h3>
+            <p>orders on WhatsApp at 11pm, often for the whole room.</p>
+          </article>
+          <article class="fuel-card">
+            <div class="fuel-avatar">B</div>
+            <h3>Biodun</h3>
+            <p>lunch in under 5 minutes, premium protein, no compromise.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6 — HOW TO ORDER -->
+    <section class="how-section" id="how">
+      <div class="container">
+        <p class="section-label">EXPERIMENT 04 · HOW TO ORDER</p>
+        <h2 class="section-headline">EAT IN <span class="text-accent">MINUTES</span></h2>
+
+        <div class="how-grid">
+          <div class="how-step">
+            <div class="how-num">01</div>
+            <h3>Pick your formula</h3>
+            <p>Browse the menu and pick your bowl.</p>
+          </div>
+          <div class="how-step">
+            <div class="how-num">02</div>
+            <h3>Message us on WhatsApp</h3>
+            <p>Send your bowl + hostel (or dine-in).</p>
+          </div>
+          <div class="how-step">
+            <div class="how-num">03</div>
+            <h3>Eat in minutes</h3>
+            <p>Dine in or get it delivered hot.</p>
+          </div>
+        </div>
+
+        <div class="how-cta">
+          <a
+            class="btn btn-primary btn-cta-pulse"
+            href="https://wa.me/2348083431010?text=Hi%20NoodleLab!%20I%20want%20to%20order%20a%20bowl%20%F0%9F%8D%9C"
+            target="_blank"
+            rel="noopener"
+          >
+            <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7 — FOOTER CTA + FOOTER -->
+    <section class="footer-cta-section">
+      <div class="container footer-cta-inner">
+        <p class="section-label">EXPERIMENT 05 · FINAL CALL</p>
+        <h2 class="footer-cta-headline">THE LAB IS OPEN. 🧪</h2>
+        <p class="footer-cta-sub">Tonight's formula is waiting. Order before midnight.</p>
+        <a
+          class="btn btn-primary btn-cta-pulse"
+          href="https://wa.me/2348083431010?text=Hi%20NoodleLab!%20I%20want%20to%20order%20a%20bowl%20%F0%9F%8D%9C"
+          target="_blank"
+          rel="noopener"
+        >
+          <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <!-- Replace src with your logo file, e.g. images/noodlelab-logo.png -->
+        <img
+          src="images/noodlelab-logo.png"
+          alt="NoodleLab logo"
+          class="footer-logo-img"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        >
+        <span class="footer-logo-fallback" aria-hidden="true">
+          <span class="logo-mark">🍜</span>
+          <span class="logo-text">NOODLE<span class="accent">LAB</span></span>
+        </span>
+        <p class="footer-tagline">"Experiment with every bowl. Fuel every breakthrough."</p>
+      </div>
+      <div class="footer-info">
+        <h4>HOURS</h4>
+        <p>Open daily<br>7AM – 12AM</p>
+      </div>
+      <div class="footer-info">
+        <h4>LOCATION</h4>
+        <p>West Gate, FUTA<br>Akure</p>
+      </div>
+      <div class="footer-info">
+        <h4>SOCIALS</h4>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/noodlelab_/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.tiktok.com/@noodle_lab?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://x.com/noodlelab_" target="_blank" rel="noopener" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 NoodleLab. Built for FUTA.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
